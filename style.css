@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    margin: 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url('https://images.unsplash.com/photo-1560762484-813fc97650a0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1074&q=80') no-repeat;
+    background-size: cover;
+    transition: all 0.5s ease-in-out;
+}
+
+.container-popup {
+    visibility: hidden;
+    width: 30%;
+    padding: 14px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -90%;
+    display: flex;
+    flex-direction: column;
+    background-color: grey;
+    border-radius: 10px;
+    background: url('https://images.unsplash.com/uploads/141103282695035fa1380/95cdfeef?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1730&q=80') no-repeat;
+    background-size: cover;
+    transition: all 0.4s ease-in-out;
+}
+
+.container>h1 {
+    font-size: 60px;
+    color: #FFF;
+    text-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+}
+
+.container-popup>h2 {
+    font-size: 30px;
+    text-align: center;
+    margin-top: 0;
+    color: rgb(103, 5, 195);
+}
+
+
+#btn-container {
+    width: 200px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    background-color: orangered;
+    border: none;
+    cursor: pointer;
+}
+
+#btn-popup {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    background-color: orangered;
+    border: none;
+    cursor: pointer;
+}
+
+#btn-container:hover,
+#btn-popup:hover {
+    background-color: orange;
+}
+
+
+
+label {
+    text-align: center;
+    margin-bottom: 4px;
+    color: rgb(103, 5, 195);
+}
+
+input {
+    outline: none;
+    border: none;
+    border-radius: 4px;
+    padding: 10px;
+}
+
+.btn-close {
+    position: absolute;
+    left: 90%;
+    top: 4%;
+    margin: 0;
+    font-size: 35px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+}
+
+.btn-close:hover {
+    color: orangered;
+}
+
+.active.container-popup {
+    visibility: visible;
+    top: -64%;
+}
+
+.active.container {
+    filter: blur(4px) brightness(0.2);
+}
